@@ -18,3 +18,9 @@ pip install -r requirements.txt
 # Execute memory isolation verification suite
 python db_triage_engine.py --test
  recovery framework featuring client-managed BYOK gateways.
+
+Security Statement
+​This engine is entirely decoupled from external asset indices or specific banking endpoints. It processes structured, anonymized organizational payload data strictly to verify logic-tree rules.
+## 📋 `requirements.txt`
+```text
+pydantic>=2.0.0
